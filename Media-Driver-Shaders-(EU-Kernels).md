@@ -102,6 +102,31 @@ find . -name cm_gpucopy_kernel* | xargs git rm
 find . -name cmrt_kernel | xargs git rm -r
 ```
 
+It is possible to rebuild shaders from sources. For that you need to have Intel Graphics Compiler (IGC) and CM Compiler (CMC) installed:
+* https://github.com/intel/cm-compiler
+* https://github.com/intel/intel-graphics-compiler
+
+As of now there are issues around proper installation of these packages on the system:
+* https://github.com/intel/intel-graphics-compiler/issues/31
+* https://github.com/intel/intel-graphics-compiler/issues/33
+* https://github.com/intel/intel-graphics-compiler/issues/35
+* https://github.com/intel/intel-graphics-compiler/issues/36
+
+Pay attention on issue [#36](https://github.com/intel/intel-graphics-compiler/issues/36): IGA (Intel Graphics Accembler) will be missing from the IGC build and it is required for VP shaders build. To build IGA manually:
+```sh
+git clone https://github.com/intel/intel-graphics-compiler.git igc
+cd igc/visa/iga
+mkdir build && cd build
+cmake ..
+make
+ln -s IGAExe/iga64 /path/to/install/bin
+```
+
+Once that will be done, please, make sure that iga64, GenX_IR and cmc are available in the PATH and configure driver as follows:
+```sh
+cmake -DENABLE_KERNELS=ON -DENABLE_NONFREE_KERNELS=OFF -DBUILD_KERNELS=ON /path/to/media/driver
+```
+
 # Build with closed source shaders
 
 To build driver with closed sources shaders, configure build with the option -DENABLE_KERNELS=ON -DENABLE_NONFREE_KERNELS=ON, i.e.:
