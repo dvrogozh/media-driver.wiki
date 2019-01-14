@@ -10,6 +10,16 @@
 |[media_driver/agnostic/gen11/codec/kernel/igcodeckrn_g11.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11/codec/kernel/igcodeckrn_g11.c)|Closed source|
 |[media_driver/agnostic/gen11_icllp/codec/kernel/igcodeckrn_g11_icllp.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11_icllp/codec/kernel/igcodeckrn_g11_icllp.c)|Closed source|
 
+The following kernels support a range of features for Gen9 Skylake platform:
+* AVC Multi Frame Encoding (MFE)
+* AVC FEI encoding
+* HEVC encoding
+* HEVC FEI encoding
+
+| Binary kernel | Sources |
+| ------------- | ------- |
+|[media_driver/agnostic/gen9_skl/codec/cmrt_kernel/*.cpp](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen9_skl/codec/cmrt_kernel)|Closed source|
+
 # Video processing shaders
 
 | Binary kernel | Sources |
@@ -21,17 +31,25 @@
 |[media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_g11_icllp.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_g11_icllp.c)|Open source ([here](https://github.com/intel/media-driver/tree/master/media_driver/agnostic/gen11_icllp/vp/kernel/Source))|
 |[media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_isa_g11_icllp.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_isa_g11_icllp.c)|Closed source|
 
-HDR shaders
+## HDR shaders
+
+High Dynamic Range (HDR) shaders:
+
+| Binary kernel | Sources |
+| ------------- | ------- |
+|[media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_isa_g11_icllp.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_isa_g11_icllp.c)|Closed source|
+
+## HVS Denoiser Shaders
+
+Human Vision System (HVS) Noise Reduction shaders:
 
 | Binary kernel | Sources |
 | ------------- | ------- |
 |[media_driver/agnostic/gen9/vp/kernel/igvpkrn_isa_g9.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen9/vp/kernel/igvpkrn_isa_g9.c)|Closed source|
-|[media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_isa_g11_icllp.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_isa_g11_icllp.c)|Closed source|
 
+# CM helper shaders
 
-# CMRT shaders
-
-GPU copy shaders:
+GPU copy shaders provides a way to accelerate video memory copy operations and avoid some drawbacks associated with copy from system to video memory:
 
 | Binary kernel | Sources |
 | ------------- | ------- |
@@ -48,12 +66,6 @@ GPU init(?) shaders:
 |[media_driver/agnostic/gen9/cm/cm_gpuinit_kernel_g9.h](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen9/cm/cm_gpuinit_kernel_g9.h)|Closed source|
 |[media_driver/agnostic/gen10/cm/cm_gpuinit_kernel_g10.h](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen10/cm/cm_gpuinit_kernel_g10.h)|Closed source|
 |[media_driver/agnostic/gen11/cm/cm_gpuinit_kernel_g11lp.h](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11/cm/cm_gpuinit_kernel_g11lp.h)|Closed source|
-
-??
-
-| Binary kernel | Sources |
-| ------------- | ------- |
-|[media_driver/agnostic/gen9_skl/codec/cmrt_kernel/*.cpp](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen9_skl/codec/cmrt_kernel)|Closed source|
 
 # Disable shaders at compile time
 
