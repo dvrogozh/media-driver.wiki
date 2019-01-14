@@ -41,7 +41,7 @@ High Dynamic Range (HDR) shaders:
 
 ## HVSVP shaders
 
-Human Visual System Video Preprocessing (HVSVP) is an adaptive temporal and spatial filter used for preprocesssing in unison with encoding, to improve compression efficiency. HVSVP uses encoder QP information plus image analysis to determine appropriate filter strength to achieve best possible compression.
+Human Visual System Video Preprocessing (HVSVP) provides an adaptive temporal and spatial filter used for pre-processing in unison with encoding to improve compression efficiency. HVSVP uses encoder QP information plus image analysis to determine appropriate filter strength to achieve best possible compression.
 
 HVSVP has 16 qp-mapping profiles to select how soft or aggressive the user wants the filter to run, where 1 is softests and 16 is most aggressive.
 
