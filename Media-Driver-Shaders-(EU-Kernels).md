@@ -39,9 +39,11 @@ High Dynamic Range (HDR) shaders:
 | ------------- | ------- |
 |[media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_isa_g11_icllp.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_isa_g11_icllp.c)|Closed source|
 
-## HVS Denoiser Shaders
+## HVSVP shaders
 
-Human Vision System (HVS) Noise Reduction shaders:
+Human Visual System Video Preprocessing (HVSVP) is an adaptive temporal and spatial filter used for preprocesssing in unison with encoding, to improve compression efficiency. HVSVP uses encoder QP information plus image analysis to determine appropriate filter strength to achieve best possible compression.
+
+HVSVP has 16 qp-mapping profiles to select how soft or aggressive the user wants the filter to run, where 1 is softests and 16 is most aggressive.
 
 | Binary kernel | Sources |
 | ------------- | ------- |
