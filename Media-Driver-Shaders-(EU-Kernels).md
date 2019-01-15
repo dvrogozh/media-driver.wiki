@@ -13,7 +13,6 @@
 The following kernels support a range of features for Gen9 Skylake platform:
 * AVC Multi Frame Encoding (MFE)
 * AVC FEI encoding
-* HEVC encoding
 * HEVC FEI encoding
 
 | Binary kernel | Sources |
