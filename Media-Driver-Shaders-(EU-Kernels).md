@@ -50,7 +50,7 @@ HVSVP has 16 qp-mapping profiles to select how soft or aggressive the user wants
 
 # CM helper shaders
 
-GPU copy shaders provides a way to accelerate video memory copy operations and avoid some drawbacks associated with copy from system to video memory:
+GPU copy shaders provide a way to accelerate video memory copy operations and avoid some drawbacks associated with copy from system to video memory:
 
 | Binary kernel | Sources |
 | ------------- | ------- |
@@ -59,7 +59,7 @@ GPU copy shaders provides a way to accelerate video memory copy operations and a
 |[media_driver/agnostic/gen10/cm/cm_gpucopy_kernel_g10.h](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen10/cm/cm_gpucopy_kernel_g10.h)|Closed source|
 |[media_driver/agnostic/gen11/cm/cm_gpucopy_kernel_g11lp.h](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11/cm/cm_gpucopy_kernel_g11lp.h)|Closed source|
 
-GPU init(?) shaders:
+GPU init shaders provide a way to initialize video resource with specific value by using EU for faster initialization operation.
 
 | Binary kernel | Sources |
 | ------------- | ------- |
