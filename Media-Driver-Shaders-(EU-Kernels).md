@@ -1,3 +1,11 @@
+* [Media codec shaders](#media-codec-shaders)
+* [Video processing shaders](#video-processing-shaders)
+  - [HDR shaders](#hdr-shaders)
+  - [HVSVP shaders](#hvsvp-shaders)
+* [CM helper shaders](#cm-helper-shaders)
+* [Disable shaders at compile time](#disable-shaders-at-compile-time)
+* [Build with closed source shaders](#build-with-closed-source-shaders)
+
 # Media codec shaders
 
 | Binary kernel | Sources |
@@ -119,23 +127,11 @@ It is possible to rebuild shaders from sources. For that you need to have Intel 
 * https://github.com/intel/cm-compiler
 * https://github.com/intel/intel-graphics-compiler
 
-As of now there are issues around proper installation of these packages on the system:
+Mind that as of now there are issues around building and installation of these packages on the system:
 * https://github.com/intel/intel-graphics-compiler/issues/31
-* https://github.com/intel/intel-graphics-compiler/issues/33
 * https://github.com/intel/intel-graphics-compiler/issues/35
-* https://github.com/intel/intel-graphics-compiler/issues/36
 
-Pay attention on issue [#36](https://github.com/intel/intel-graphics-compiler/issues/36): IGA (Intel Graphics Accembler) will be missing from the IGC build and it is required for VP shaders build. To build IGA manually:
-```sh
-git clone https://github.com/intel/intel-graphics-compiler.git igc
-cd igc/visa/iga
-mkdir build && cd build
-cmake ..
-make
-ln -s IGAExe/iga64 /path/to/install/bin
-```
-
-Once that will be done, please, make sure that iga64, GenX_IR and cmc are available in the PATH and configure driver as follows:
+Please, make sure that iga64, GenX_IR and cmc are available in the PATH and configure driver as follows:
 ```sh
 cmake -DENABLE_KERNELS=ON -DENABLE_NONFREE_KERNELS=OFF -DBUILD_KERNELS=ON /path/to/media/driver
 ```
