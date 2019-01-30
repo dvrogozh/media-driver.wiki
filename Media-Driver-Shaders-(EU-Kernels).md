@@ -40,7 +40,7 @@ The following kernels support a range of features for Gen9 Skylake platform:
 
 ## HDR shaders
 
-High Dynamic Range (HDR) shaders:
+High Dynamic Range (HDR) Video Processing provides a tone mapping filter for pre-processing and post-processing in transcoding and playback usage scenarios for adjust video for proper rendering on a display.
 
 | Binary kernel | Sources |
 | ------------- | ------- |
