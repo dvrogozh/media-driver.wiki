@@ -35,8 +35,8 @@ The following kernels support a range of features for Gen9 Skylake platform:
 |[media_driver/agnostic/gen9/vp/kernel/igvpkrn_g9.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen9/vp/kernel/igvpkrn_g9.c)|Closed source|
 |[media_driver/agnostic/gen9/vp/kernel/igvpkrn_isa_g9.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen9/vp/kernel/igvpkrn_isa_g9.c)|Closed source|
 |[media_driver/agnostic/gen10/vp/kernel/igvpkrn_g10.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen10/vp/kernel/igvpkrn_g10.c)|Closed source|
-|[media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_g11_icllp.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_g11_icllp.c)|Open source ([here](https://github.com/intel/media-driver/tree/master/media_driver/agnostic/gen11_icllp/vp/kernel/Source))|
-|[media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_isa_g11_icllp.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_isa_g11_icllp.c)|Closed source|
+|[media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_g11_icllp.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11_icllp/vp/kernel/igvpkrn_g11_icllp.c)|Closed source|
+|[media_driver/agnostic/gen11_icllp/vp/kernel_free/igvpkrn_g11_icllp.c](https://github.com/intel/media-driver/blob/master/media_driver/agnostic/gen11_icllp/vp/kernel_free/igvpkrn_g11_icllp.c)|Open [source](https://github.com/intel/media-driver/tree/master/media_driver/agnostic/gen11_icllp/vp/kernel_free/Source)|
 
 ## HDR shaders
 
